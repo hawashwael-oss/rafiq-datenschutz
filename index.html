@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutzerklärung – Rafiq</title>
+<style>
+:root{--bg:#F7FAF8;--fg:#14202B;--muted:#4A5866;--line:#D5E0DA;--accent:#16805E}
+@media (prefers-color-scheme:dark){:root{--bg:#0C1418;--fg:#EEF4F1;--muted:#A9BAB2;--line:#24363A;--accent:#5BC79E}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 60px}
+h1{font-size:1.6rem;line-height:1.3} h2{font-size:1.2rem;margin-top:2rem;color:var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:.92rem;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+a{color:var(--accent)} footer{margin-top:40px;color:var(--muted);font-size:.85rem}
+</style></head><body><main>
+<h1>Datenschutzerklärung – رفيقك الإسلامي (Rafiq · NurIslam)</h1>
+<p>Stand: Dezember 2026 · App-Paket: de.nurislam.app</p>
+<h2>1. Verantwortlicher</h2>
+<p>Wael Hawash, Leipziger Straße 113, 34123 Kassel, Deutschland<br />
+E-Mail: app.rafiqak@gmail.com</p>
+<h2>2. Grundsatz</h2>
+<p>Die App ist kostenlos, ohne Werbung, ohne Benutzerkonto und ohne Analyse- oder Tracking-Dienste.
+Favoriten, Lesezeichen, eigene Bittgebete, Gebets-Tracker, Khatma-Plan, Tasbih-Stand, Lernstand der Bittgebete,
+der Verlauf von „Frag Rafiq“ (abschaltbar und löschbar), Einstellungen
+und importierte Adhan-Dateien werden <strong>nur auf deinem Gerät</strong> gespeichert. Eine Sicherungsdatei
+entsteht nur, wenn du sie selbst speicherst, und nur an dem Ort, den du wählst.</p>
+<h2>3. Welche Daten an wen gehen – und warum</h2>
+<table>
+<thead>
+<tr>
+<th>Funktion</th>
+<th>Empfänger</th>
+<th>Übertragene Daten</th>
+<th>Zweck</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gebetszeiten</td>
+<td>Aladhan (api.aladhan.com)</td>
+<td>Koordinaten oder gewählter Ort, Datum, Berechnungsmethode, ʿAsr-Berechnung, IP-Adresse</td>
+<td>Gebetszeiten berechnen. Ohne Internet rechnet die App offline auf dem Gerät.</td>
+</tr>
+<tr>
+<td>Moscheesuche, Ortssuche</td>
+<td>OpenStreetMap-Dienste (Overpass, Nominatim)</td>
+<td>Kartenausschnitt bzw. Koordinaten, Suchbegriff (bei der Ortssuche nur der eingetippte Ortsname, erst nach Tippen auf „Suchen“), IP-Adresse</td>
+<td>Moscheen in der Nähe finden, Adresse ermitteln, Gebetsort ohne GPS festlegen</td>
+</tr>
+<tr>
+<td>Karte</td>
+<td>OpenStreetMap-Kacheln, Leaflet über unpkg.com</td>
+<td>Kartenausschnitt, IP-Adresse</td>
+<td>Karte anzeigen (erst nach Öffnen der Karte)</td>
+</tr>
+<tr>
+<td>Koran-Rezitation (online)</td>
+<td>King Fahd Complex (download.qurancomplex.gov.sa); bei Ausfall Ersatzserver (cdn.mp3quran.net, download.quranicaudio.com)</td>
+<td>IP-Adresse, angeforderte Sure</td>
+<td>Audio streamen. Eingebaute Suren laufen offline.</td>
+</tr>
+<tr>
+<td>„Frag Rafiq“ (KI)</td>
+<td>Cloudflare (Worker des Entwicklers; bei Ausfall von Gemini zusätzlich Cloudflare Workers AI als Ersatz) und Google (Gemini API)</td>
+<td>deine Frage und die letzten Nachrichten des Gesprächs, IP-Adresse</td>
+<td>Antwort erzeugen. Häufige, kurze Erstfragen ohne persönliche Angaben werden bis zu 30 Tage nur als Prüfsumme der Frage mit der fertigen Antwort zwischengespeichert. Bittgebet-Fragen beantwortet die App direkt aus ihren eigenen Inhalten, ohne Übertragung. Bitte keine persönlichen Daten eingeben.</td>
+</tr>
+<tr>
+<td>Links zu Quellen</td>
+<td>sunnah.com, quran.com, tanzil.net u. a.</td>
+<td>nur wenn du einen Link öffnest, im Browser</td>
+<td>Quelle nachlesen</td>
+</tr>
+</tbody>
+</table>
+<p>Für „Frag Rafiq“ gilt ein Tageslimit an Fragen. Dafür speichert der Worker nur einen anonymen
+Tageszähler: aus der IP-Adresse wird zusammen mit dem Datum ein nicht umkehrbarer Prüfwert (SHA-256)
+gebildet. Die IP-Adresse selbst wird nicht gespeichert; Zähler vergangener Tage werden gelöscht.</p>
+<p>Der Standort wird nur verwendet, wenn du ihn erlaubst (Gebetszeiten, Qibla, Moscheen). Die Qibla-
+Richtung wird vollständig auf dem Gerät berechnet.</p>
+<h2>4. Berechtigungen</h2>
+<ul>
+<li><strong>Standort:</strong> Gebetszeiten, Qibla, Moscheen in der Nähe.</li>
+<li><strong>Benachrichtigungen, exakte Alarme, Akku-Optimierung:</strong> Adhan pünktlich auslösen.</li>
+<li><strong>Vibration:</strong> Adhan ohne Ton, Tasbih-Zähler.</li>
+<li><strong>Internet:</strong> siehe Abschnitt 3.</li>
+</ul>
+<h2>5. Rechtsgrundlage und Speicherdauer</h2>
+<p>Die Übermittlungen erfolgen zur Bereitstellung der jeweils von dir genutzten Funktion
+(Art. 6 Abs. 1 lit. b und f DSGVO). Die App speichert keine personenbezogenen Daten dauerhaft auf Servern des Entwicklers. Für Rafiq
+werden Anfragen nur zur Beantwortung verarbeitet; ausgenommen sind der oben beschriebene
+Antwort-Zwischenspeicher (höchstens 30 Tage, ohne persönliche Angaben) und der anonyme Tageszähler.
+Für die Verarbeitung durch die genannten Dienste gelten deren Datenschutzerklärungen.</p>
+<h2>6. Deine Rechte</h2>
+<p>Auskunft, Berichtigung, Löschung, Einschränkung, Widerspruch und Beschwerde bei einer
+Datenschutzaufsichtsbehörde. Lokale Daten löschst du, indem du die App-Daten in den
+Android-Einstellungen löschst oder die App deinstallierst.</p>
+<h2>7. Kinder</h2>
+<p>Die App richtet sich an alle Altersgruppen und erhebt keine Daten, um Kinder zu identifizieren.
+„Frag Rafiq“ sollte von Kindern nur gemeinsam mit Erwachsenen genutzt werden.</p>
+<footer>Diese Seite gehört zur kostenlosen, werbefreien App „رفيقك الإسلامي – Rafiq“ (de.nurislam.app).</footer>
+</main></body></html>
