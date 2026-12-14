@@ -1,20 +1,41 @@
 <!doctype html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Datenschutzerklärung – Rafiq</title>
+<title>Datenschutzerklärung · Privacy Policy · سياسة الخصوصية – Rafiq</title>
 <style>
-:root{--bg:#F7FAF8;--fg:#14202B;--muted:#4A5866;--line:#D5E0DA;--accent:#16805E}
-@media (prefers-color-scheme:dark){:root{--bg:#0C1418;--fg:#EEF4F1;--muted:#A9BAB2;--line:#24363A;--accent:#5BC79E}}
+:root{--bg:#F7FAF8;--fg:#14202B;--muted:#4A5866;--line:#D5E0DA;--accent:#16805E;--chip:#E6F0EB}
+@media (prefers-color-scheme:dark){:root{--bg:#0C1418;--fg:#EEF4F1;--muted:#A9BAB2;--line:#24363A;--accent:#5BC79E;--chip:#16262A}}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:860px;margin:0 auto;padding:28px 16px 60px}
+main{max-width:860px;margin:0 auto;padding:20px 16px 60px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+nav a{padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--chip);color:var(--fg);text-decoration:none;font-size:.95rem}
+nav a.on{border-color:var(--accent);color:var(--accent);font-weight:600}
 h1{font-size:1.6rem;line-height:1.3} h2{font-size:1.2rem;margin-top:2rem;color:var(--accent)}
 table{width:100%;border-collapse:collapse;font-size:.92rem;display:block;overflow-x:auto}
-th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+th,td{border:1px solid var(--line);padding:8px;text-align:start;vertical-align:top}
 a{color:var(--accent)} footer{margin-top:40px;color:var(--muted);font-size:.85rem}
-</style></head><body><main>
+.note{padding:10px 12px;border-inline-start:3px solid var(--accent);background:var(--chip);border-radius:6px}
+section{border-top:1px solid var(--line);margin-top:24px}
+section:first-of-type{border-top:0;margin-top:0}
+section[dir="rtl"]{font-family:"Noto Naskh Arabic","Segoe UI",Tahoma,system-ui,sans-serif;font-size:17px;line-height:1.9}
+.js section{display:none} .js section.on{display:block;border-top:0;margin-top:0}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head><body><main>
+<nav aria-label="Sprache / Language">
+<a href="#de" data-l="de" lang="de">Deutsch</a>
+<a href="#ar" data-l="ar" lang="ar">العربية</a>
+<a href="#en" data-l="en" lang="en">English</a>
+<a href="#tr" data-l="tr" lang="tr">Türkçe</a>
+<a href="#fr" data-l="fr" lang="fr">Français</a>
+<a href="#es" data-l="es" lang="es">Español</a>
+</nav>
+
+<!-- ===================== DEUTSCH (verbindliche Fassung) ===================== -->
+<section id="de" lang="de" dir="ltr">
 <h1>Datenschutzerklärung – رفيقك الإسلامي (Rafiq · NurIslam)</h1>
 <p>Stand: Dezember 2026 · App-Paket: de.nurislam.app</p>
 <h2>1. Verantwortlicher</h2>
-<p>Wael Hawash, Leipziger Straße 113, 34123 Kassel, Deutschland<br />
+<p>Wael Hawash, Leipziger Straße 113, 34123 Kassel, Deutschland<br>
 E-Mail: app.rafiqak@gmail.com</p>
 <h2>2. Grundsatz</h2>
 <p>Die App ist kostenlos, ohne Werbung, ohne Benutzerkonto und ohne Analyse- oder Tracking-Dienste.
@@ -24,58 +45,19 @@ und importierte Adhan-Dateien werden <strong>nur auf deinem Gerät</strong> gesp
 entsteht nur, wenn du sie selbst speicherst, und nur an dem Ort, den du wählst.</p>
 <h2>3. Welche Daten an wen gehen – und warum</h2>
 <table>
-<thead>
-<tr>
-<th>Funktion</th>
-<th>Empfänger</th>
-<th>Übertragene Daten</th>
-<th>Zweck</th>
-</tr>
-</thead>
+<thead><tr><th>Funktion</th><th>Empfänger</th><th>Übertragene Daten</th><th>Zweck</th></tr></thead>
 <tbody>
-<tr>
-<td>Gebetszeiten</td>
-<td>Aladhan (api.aladhan.com)</td>
-<td>Koordinaten oder gewählter Ort, Datum, Berechnungsmethode, ʿAsr-Berechnung, IP-Adresse</td>
-<td>Gebetszeiten berechnen. Ohne Internet rechnet die App offline auf dem Gerät.</td>
-</tr>
-<tr>
-<td>Moscheesuche, Ortssuche</td>
-<td>OpenStreetMap-Dienste (Overpass, Nominatim)</td>
-<td>Kartenausschnitt bzw. Koordinaten, Suchbegriff (bei der Ortssuche nur der eingetippte Ortsname, erst nach Tippen auf „Suchen“), IP-Adresse</td>
-<td>Moscheen in der Nähe finden, Adresse ermitteln, Gebetsort ohne GPS festlegen</td>
-</tr>
-<tr>
-<td>Karte</td>
-<td>OpenStreetMap-Kacheln, Leaflet über unpkg.com</td>
-<td>Kartenausschnitt, IP-Adresse</td>
-<td>Karte anzeigen (erst nach Öffnen der Karte)</td>
-</tr>
-<tr>
-<td>Koran-Rezitation (online)</td>
-<td>King Fahd Complex (download.qurancomplex.gov.sa); bei Ausfall Ersatzserver (cdn.mp3quran.net, download.quranicaudio.com)</td>
-<td>IP-Adresse, angeforderte Sure</td>
-<td>Audio streamen. Eingebaute Suren laufen offline.</td>
-</tr>
-<tr>
-<td>„Frag Rafiq“ (KI)</td>
-<td>Cloudflare (Worker des Entwicklers; bei Ausfall von Gemini zusätzlich Cloudflare Workers AI als Ersatz) und Google (Gemini API)</td>
-<td>deine Frage und die letzten Nachrichten des Gesprächs, IP-Adresse</td>
-<td>Antwort erzeugen. Häufige, kurze Erstfragen ohne persönliche Angaben werden bis zu 30 Tage nur als Prüfsumme der Frage mit der fertigen Antwort zwischengespeichert. Bittgebet-Fragen beantwortet die App direkt aus ihren eigenen Inhalten, ohne Übertragung. Bitte keine persönlichen Daten eingeben.</td>
-</tr>
-<tr>
-<td>Links zu Quellen</td>
-<td>sunnah.com, quran.com, tanzil.net u. a.</td>
-<td>nur wenn du einen Link öffnest, im Browser</td>
-<td>Quelle nachlesen</td>
-</tr>
-</tbody>
-</table>
+<tr><td>Gebetszeiten</td><td>Aladhan (api.aladhan.com)</td><td>Koordinaten oder gewählter Ort, Datum, Berechnungsmethode, ʿAsr-Berechnung, IP-Adresse</td><td>Gebetszeiten berechnen. Ohne Internet rechnet die App offline auf dem Gerät.</td></tr>
+<tr><td>Moscheesuche, Ortssuche</td><td>OpenStreetMap-Dienste (Overpass, Nominatim)</td><td>Kartenausschnitt bzw. Koordinaten, Suchbegriff (bei der Ortssuche nur der eingetippte Ortsname, erst nach Tippen auf „Suchen“), IP-Adresse</td><td>Moscheen in der Nähe finden, Adresse ermitteln, Gebetsort ohne GPS festlegen</td></tr>
+<tr><td>Karte</td><td>OpenStreetMap-Kacheln, Leaflet über unpkg.com</td><td>Kartenausschnitt, IP-Adresse</td><td>Karte anzeigen (erst nach Öffnen der Karte)</td></tr>
+<tr><td>Koran-Rezitation (online)</td><td>King Fahd Complex (download.qurancomplex.gov.sa); bei Ausfall Ersatzserver (cdn.mp3quran.net, download.quranicaudio.com)</td><td>IP-Adresse, angeforderte Sure</td><td>Audio streamen. Eingebaute Suren laufen offline.</td></tr>
+<tr><td>„Frag Rafiq“ (KI)</td><td>Cloudflare (Worker des Entwicklers; bei Ausfall von Gemini zusätzlich Cloudflare Workers AI als Ersatz) und Google (Gemini API)</td><td>deine Frage und die letzten Nachrichten des Gesprächs, IP-Adresse</td><td>Antwort erzeugen. Häufige, kurze Erstfragen ohne persönliche Angaben werden bis zu 30 Tage nur als Prüfsumme der Frage mit der fertigen Antwort zwischengespeichert. Bittgebet-Fragen beantwortet die App direkt aus ihren eigenen Inhalten, ohne Übertragung. Bitte keine persönlichen Daten eingeben.</td></tr>
+<tr><td>Links zu Quellen</td><td>sunnah.com, quran.com, tanzil.net u. a.</td><td>nur wenn du einen Link öffnest, im Browser</td><td>Quelle nachlesen</td></tr>
+</tbody></table>
 <p>Für „Frag Rafiq“ gilt ein Tageslimit an Fragen. Dafür speichert der Worker nur einen anonymen
 Tageszähler: aus der IP-Adresse wird zusammen mit dem Datum ein nicht umkehrbarer Prüfwert (SHA-256)
 gebildet. Die IP-Adresse selbst wird nicht gespeichert; Zähler vergangener Tage werden gelöscht.</p>
-<p>Der Standort wird nur verwendet, wenn du ihn erlaubst (Gebetszeiten, Qibla, Moscheen). Die Qibla-
-Richtung wird vollständig auf dem Gerät berechnet.</p>
+<p>Der Standort wird nur verwendet, wenn du ihn erlaubst (Gebetszeiten, Qibla, Moscheen). Die Qibla-Richtung wird vollständig auf dem Gerät berechnet.</p>
 <h2>4. Berechtigungen</h2>
 <ul>
 <li><strong>Standort:</strong> Gebetszeiten, Qibla, Moscheen in der Nähe.</li>
@@ -96,5 +78,273 @@ Android-Einstellungen löschst oder die App deinstallierst.</p>
 <h2>7. Kinder</h2>
 <p>Die App richtet sich an alle Altersgruppen und erhebt keine Daten, um Kinder zu identifizieren.
 „Frag Rafiq“ sollte von Kindern nur gemeinsam mit Erwachsenen genutzt werden.</p>
-<footer>Diese Seite gehört zur kostenlosen, werbefreien App „رفيقك الإسلامي – Rafiq“ (de.nurislam.app).</footer>
-</main></body></html>
+<p class="note">Diese deutsche Fassung ist verbindlich. Die Übersetzungen dienen dem besseren Verständnis.</p>
+</section>
+
+<!-- ===================== العربية ===================== -->
+<section id="ar" lang="ar" dir="rtl">
+<h1>سياسة الخصوصية – رفيقك الإسلامي (Rafiq · NurIslam)</h1>
+<p>آخر تحديث: ديسمبر 2026 · حزمة التطبيق: <bdi dir="ltr">de.nurislam.app</bdi></p>
+<p class="note">هذه ترجمة لتسهيل الفهم. النسخة الألمانية هي النسخة المعتمدة قانونيًا.</p>
+<h2>1. المسؤول عن البيانات</h2>
+<p>وائل هواش، <bdi dir="ltr">Leipziger Straße 113, 34123 Kassel</bdi>، ألمانيا<br>
+البريد الإلكتروني: <bdi dir="ltr">app.rafiqak@gmail.com</bdi></p>
+<h2>2. المبدأ الأساسي</h2>
+<p>التطبيق مجاني، بلا إعلانات، وبلا حساب مستخدم، ولا يستخدم أي خدمات تحليل أو تتبّع.
+المفضلة، والعلامات، وأدعيتك الخاصة، ومتابعة الصلوات، وخطة الختمة، وعدّاد التسبيح، وتقدّمك في حفظ الأدعية،
+وسجلّ محادثات «اسأل رفيقك» (يمكنك إيقافه وحذفه)، والإعدادات، وملفات الأذان التي تضيفها بنفسك –
+كل ذلك يُحفظ <strong>على جهازك فقط</strong>. ولا يُنشأ ملف نسخة احتياطية إلا إذا حفظته أنت بنفسك، وفي المكان الذي تختاره.</p>
+<h2>3. أي بيانات تُرسَل، وإلى من، ولماذا</h2>
+<table>
+<thead><tr><th>الميزة</th><th>الجهة المستقبِلة</th><th>البيانات المرسلة</th><th>الغرض</th></tr></thead>
+<tbody>
+<tr><td>مواقيت الصلاة</td><td>Aladhan (api.aladhan.com)</td><td>الإحداثيات أو المكان الذي اخترته، والتاريخ، وطريقة الحساب، وطريقة حساب العصر، وعنوان IP</td><td>حساب مواقيت الصلاة. وعند انقطاع الإنترنت يحسبها التطبيق على جهازك دون اتصال.</td></tr>
+<tr><td>البحث عن المساجد والأماكن</td><td>خدمات OpenStreetMap ‏(Overpass وNominatim)</td><td>جزء الخريطة المعروض أو الإحداثيات، وكلمة البحث (في البحث عن مكان: اسم المكان الذي كتبته فقط، وبعد الضغط على «بحث» فقط)، وعنوان IP</td><td>إيجاد المساجد القريبة، ومعرفة العنوان، وتحديد مكان الصلاة دون GPS</td></tr>
+<tr><td>الخريطة</td><td>خرائط OpenStreetMap، ومكتبة Leaflet عبر unpkg.com</td><td>جزء الخريطة المعروض، وعنوان IP</td><td>عرض الخريطة (فقط بعد فتحها)</td></tr>
+<tr><td>تلاوة القرآن عبر الإنترنت</td><td>مجمع الملك فهد (download.qurancomplex.gov.sa)؛ وعند تعطّله خوادم بديلة (cdn.mp3quran.net وdownload.quranicaudio.com)</td><td>عنوان IP، والسورة المطلوبة</td><td>تشغيل التلاوة. السور المضمّنة في التطبيق تعمل دون اتصال.</td></tr>
+<tr><td>«اسأل رفيقك» (ذكاء اصطناعي)</td><td>Cloudflare (خادم تابع للمطوّر؛ وعند تعطّل Gemini يُستخدم Cloudflare Workers AI بديلًا) وGoogle ‏(Gemini API)</td><td>سؤالك وآخر رسائل المحادثة، وعنوان IP</td><td>إنشاء الجواب. الأسئلة الأولى القصيرة والمتكررة التي لا تحتوي على معلومات شخصية تُحفظ مؤقتًا مدة أقصاها 30 يومًا، على شكل بصمة رقمية للسؤال مع الجواب الجاهز فقط. أما أسئلة الأدعية فيجيب عنها التطبيق مباشرة من محتواه دون إرسال أي شيء. نرجو ألا تكتب بيانات شخصية.</td></tr>
+<tr><td>روابط المصادر</td><td>sunnah.com وquran.com وtanzil.net وغيرها</td><td>فقط عندما تفتح رابطًا، وذلك في المتصفح</td><td>الاطلاع على المصدر</td></tr>
+</tbody></table>
+<p>لميزة «اسأل رفيقك» حدّ يومي لعدد الأسئلة. ولهذا لا يحفظ الخادم إلا عدّادًا يوميًا مجهول الهوية:
+يُشتق من عنوان IP مع التاريخ رمزٌ لا يمكن عكسه (SHA-256). أما عنوان IP نفسه فلا يُحفظ، وتُحذف عدّادات الأيام السابقة.</p>
+<p>لا يُستخدم موقعك إلا إذا سمحت بذلك (لمواقيت الصلاة، والقبلة، والمساجد). واتجاه القبلة يُحسب بالكامل على جهازك.</p>
+<h2>4. الأذونات</h2>
+<ul>
+<li><strong>الموقع:</strong> مواقيت الصلاة، والقبلة، والمساجد القريبة.</li>
+<li><strong>الإشعارات، والمنبّهات الدقيقة، وتحسين البطارية:</strong> ليُرفع الأذان في وقته تمامًا.</li>
+<li><strong>الاهتزاز:</strong> الأذان دون صوت، وعدّاد التسبيح.</li>
+<li><strong>الإنترنت:</strong> انظر البند 3.</li>
+</ul>
+<h2>5. الأساس القانوني ومدة الحفظ</h2>
+<p>تُرسَل البيانات لتقديم الميزة التي تستخدمها أنت في كل مرة
+(المادة 6، الفقرة 1، البندان (ب) و(و) من اللائحة الأوروبية العامة لحماية البيانات GDPR). ولا يحفظ التطبيق أي بيانات شخصية بشكل دائم على خوادم المطوّر.
+وفي «اسأل رفيقك» تُعالَج الأسئلة للإجابة عنها فقط، باستثناء الحفظ المؤقت للأجوبة المذكور أعلاه
+(30 يومًا على الأكثر، ودون معلومات شخصية) والعدّاد اليومي المجهول الهوية.
+وتسري على معالجة البيانات لدى الخدمات المذكورة سياساتُ الخصوصية الخاصة بها.</p>
+<h2>6. حقوقك</h2>
+<p>لك الحق في الاطلاع على بياناتك وتصحيحها وحذفها وتقييد معالجتها والاعتراض عليها، والحق في تقديم شكوى إلى هيئة رقابية لحماية البيانات.
+ولحذف البيانات المحفوظة على جهازك، امسح بيانات التطبيق من إعدادات أندرويد أو احذف التطبيق.</p>
+<h2>7. الأطفال</h2>
+<p>التطبيق موجّه لجميع الأعمار، ولا يجمع أي بيانات للتعرّف على الأطفال.
+ويُستحسن ألا يستخدم الأطفال «اسأل رفيقك» إلا مع شخص بالغ.</p>
+</section>
+
+<!-- ===================== ENGLISH ===================== -->
+<section id="en" lang="en" dir="ltr">
+<h1>Privacy Policy – رفيقك الإسلامي (Rafiq · NurIslam)</h1>
+<p>Last updated: December 2026 · App package: de.nurislam.app</p>
+<p class="note">This is a translation to help you understand the policy. The German version is the legally binding one.</p>
+<h2>1. Who is responsible</h2>
+<p>Wael Hawash, Leipziger Straße 113, 34123 Kassel, Germany<br>
+Email: app.rafiqak@gmail.com</p>
+<h2>2. The basics</h2>
+<p>The app is free. It has no ads, no user account and no analytics or tracking services.
+Your favourites, bookmarks, your own supplications, prayer tracker, khatma plan, tasbih count, your progress in learning supplications,
+your “Ask Rafiq” history (you can turn it off and delete it), your settings
+and any adhan files you add are stored <strong>only on your device</strong>. A backup file is only created if you save one yourself, and only where you choose.</p>
+<h2>3. What data goes where – and why</h2>
+<table>
+<thead><tr><th>Feature</th><th>Recipient</th><th>Data sent</th><th>Purpose</th></tr></thead>
+<tbody>
+<tr><td>Prayer times</td><td>Aladhan (api.aladhan.com)</td><td>Coordinates or the place you chose, date, calculation method, ʿAsr method, IP address</td><td>To calculate prayer times. Without internet, the app calculates them offline on your device.</td></tr>
+<tr><td>Mosque search, place search</td><td>OpenStreetMap services (Overpass, Nominatim)</td><td>Map area or coordinates, search term (for place search, only the place name you typed, and only after you tap “Search”), IP address</td><td>To find nearby mosques, look up an address, or set your prayer location without GPS</td></tr>
+<tr><td>Map</td><td>OpenStreetMap tiles, Leaflet via unpkg.com</td><td>Map area, IP address</td><td>To show the map (only once you open it)</td></tr>
+<tr><td>Quran recitation (online)</td><td>King Fahd Complex (download.qurancomplex.gov.sa); if it is unavailable, backup servers (cdn.mp3quran.net, download.quranicaudio.com)</td><td>IP address, requested surah</td><td>To stream the audio. Surahs built into the app play offline.</td></tr>
+<tr><td>“Ask Rafiq” (AI)</td><td>Cloudflare (the developer’s worker; if Gemini is down, Cloudflare Workers AI is used as a backup) and Google (Gemini API)</td><td>Your question and the last messages of the conversation, IP address</td><td>To create the answer. Common, short first questions without personal details are cached for up to 30 days, stored only as a checksum of the question together with the finished answer. Questions about supplications are answered directly from the app’s own content, without sending anything. Please don’t enter personal information.</td></tr>
+<tr><td>Links to sources</td><td>sunnah.com, quran.com, tanzil.net and others</td><td>Only when you open a link, in your browser</td><td>To read the source</td></tr>
+</tbody></table>
+<p>“Ask Rafiq” has a daily limit on questions. To enforce it, the worker only keeps an anonymous daily counter:
+your IP address and the date are turned into a one-way checksum (SHA-256) that can’t be reversed. The IP address itself is not stored, and counters from previous days are deleted.</p>
+<p>Your location is only used if you allow it (prayer times, qibla, mosques). The qibla direction is calculated entirely on your device.</p>
+<h2>4. Permissions</h2>
+<ul>
+<li><strong>Location:</strong> prayer times, qibla, nearby mosques.</li>
+<li><strong>Notifications, exact alarms, battery optimisation:</strong> so the adhan plays right on time.</li>
+<li><strong>Vibration:</strong> silent adhan, tasbih counter.</li>
+<li><strong>Internet:</strong> see section 3.</li>
+</ul>
+<h2>5. Legal basis and how long data is kept</h2>
+<p>Data is only sent to provide the feature you are using at the time
+(Art. 6(1)(b) and (f) GDPR). The app does not permanently store any personal data on the developer’s servers. For Rafiq,
+questions are only processed to answer them – except for the answer cache described above
+(no more than 30 days, without personal details) and the anonymous daily counter.
+Processing by the services listed above is covered by their own privacy policies.</p>
+<h2>6. Your rights</h2>
+<p>You have the right to access, correct and delete your data, to restrict or object to its processing, and to complain to a data protection authority.
+To delete the data stored on your device, clear the app’s data in your Android settings or uninstall the app.</p>
+<h2>7. Children</h2>
+<p>The app is meant for all ages and does not collect any data to identify children.
+Children should only use “Ask Rafiq” together with an adult.</p>
+</section>
+
+<!-- ===================== TÜRKÇE ===================== -->
+<section id="tr" lang="tr" dir="ltr">
+<h1>Gizlilik Politikası – رفيقك الإسلامي (Rafiq · NurIslam)</h1>
+<p>Son güncelleme: Aralık 2026 · Uygulama paketi: de.nurislam.app</p>
+<p class="note">Bu metin, daha kolay anlaşılsın diye hazırlanmış bir çeviridir. Hukuken geçerli olan, Almanca metindir.</p>
+<h2>1. Sorumlu kişi</h2>
+<p>Wael Hawash, Leipziger Straße 113, 34123 Kassel, Almanya<br>
+E-posta: app.rafiqak@gmail.com</p>
+<h2>2. Temel ilke</h2>
+<p>Uygulama ücretsizdir; reklam, kullanıcı hesabı ya da analiz veya takip hizmeti yoktur.
+Favorilerin, yer imlerin, kendi duaların, namaz takibin, hatim planın, tesbih sayın, duaları ezberleme durumun,
+“Rafiq’e sor” geçmişin (kapatabilir ve silebilirsin), ayarların
+ve eklediğin ezan dosyaları <strong>yalnızca cihazında</strong> saklanır. Yedek dosyası ancak sen kendin kaydedersen ve yalnızca senin seçtiğin yerde oluşturulur.</p>
+<h2>3. Hangi veriler, kime ve neden gönderilir</h2>
+<table>
+<thead><tr><th>Özellik</th><th>Alıcı</th><th>Gönderilen veriler</th><th>Amaç</th></tr></thead>
+<tbody>
+<tr><td>Namaz vakitleri</td><td>Aladhan (api.aladhan.com)</td><td>Koordinatlar veya seçtiğin yer, tarih, hesaplama yöntemi, ikindi hesabı, IP adresi</td><td>Namaz vakitlerini hesaplamak. İnternet yoksa uygulama vakitleri çevrimdışı olarak cihazında hesaplar.</td></tr>
+<tr><td>Cami arama, yer arama</td><td>OpenStreetMap hizmetleri (Overpass, Nominatim)</td><td>Harita bölümü veya koordinatlar, arama terimi (yer aramada yalnızca yazdığın yer adı ve yalnızca “Ara”ya dokunduktan sonra), IP adresi</td><td>Yakındaki camileri bulmak, adresi belirlemek, GPS olmadan namaz yerini ayarlamak</td></tr>
+<tr><td>Harita</td><td>OpenStreetMap harita karoları, unpkg.com üzerinden Leaflet</td><td>Harita bölümü, IP adresi</td><td>Haritayı göstermek (yalnızca haritayı açtığında)</td></tr>
+<tr><td>Kur’an tilaveti (çevrimiçi)</td><td>Kral Fahd Kur’an Basım Kompleksi (download.qurancomplex.gov.sa); erişilemezse yedek sunucular (cdn.mp3quran.net, download.quranicaudio.com)</td><td>IP adresi, istenen sure</td><td>Sesi çalmak. Uygulamaya yüklü sureler çevrimdışı çalışır.</td></tr>
+<tr><td>“Rafiq’e sor” (yapay zekâ)</td><td>Cloudflare (geliştiricinin sunucusu; Gemini çalışmazsa yedek olarak Cloudflare Workers AI) ve Google (Gemini API)</td><td>Sorun ve sohbetteki son mesajlar, IP adresi</td><td>Cevabı oluşturmak. Kişisel bilgi içermeyen, sık sorulan kısa ilk sorular en fazla 30 gün boyunca saklanır; bunlar yalnızca sorunun sağlama değeri ve hazır cevap olarak tutulur. Dualarla ilgili soruları uygulama hiçbir şey göndermeden kendi içeriğinden cevaplar. Lütfen kişisel bilgi yazma.</td></tr>
+<tr><td>Kaynak bağlantıları</td><td>sunnah.com, quran.com, tanzil.net ve diğerleri</td><td>Yalnızca bir bağlantıyı açtığında, tarayıcıda</td><td>Kaynağı okumak</td></tr>
+</tbody></table>
+<p>“Rafiq’e sor” için günlük bir soru sınırı vardır. Bunun için sunucu yalnızca anonim bir günlük sayaç tutar:
+IP adresin ve tarihten geri döndürülemeyen bir sağlama değeri (SHA-256) oluşturulur. IP adresinin kendisi saklanmaz; önceki günlerin sayaçları silinir.</p>
+<p>Konumun yalnızca izin verirsen kullanılır (namaz vakitleri, kıble, camiler). Kıble yönü tamamen cihazında hesaplanır.</p>
+<h2>4. İzinler</h2>
+<ul>
+<li><strong>Konum:</strong> namaz vakitleri, kıble, yakındaki camiler.</li>
+<li><strong>Bildirimler, tam zamanlı alarmlar, pil optimizasyonu:</strong> ezanın tam vaktinde okunması için.</li>
+<li><strong>Titreşim:</strong> sessiz ezan, tesbih sayacı.</li>
+<li><strong>İnternet:</strong> bkz. madde 3.</li>
+</ul>
+<h2>5. Hukuki dayanak ve saklama süresi</h2>
+<p>Veriler, yalnızca o anda kullandığın özelliği sağlamak için gönderilir
+(AB Genel Veri Koruma Tüzüğü (GDPR) md. 6/1 (b) ve (f)). Uygulama, geliştiricinin sunucularında hiçbir kişisel veriyi kalıcı olarak saklamaz. Rafiq’te
+sorular yalnızca cevaplanmak için işlenir; yukarıda açıklanan cevap önbelleği
+(en fazla 30 gün, kişisel bilgi olmadan) ve anonim günlük sayaç bunun dışındadır.
+Adı geçen hizmetlerin yaptığı işlemler için kendi gizlilik politikaları geçerlidir.</p>
+<h2>6. Hakların</h2>
+<p>Verilerin hakkında bilgi alma, düzeltme, silme, işlemeyi kısıtlama ve itiraz etme hakkın, ayrıca bir veri koruma denetim makamına şikâyette bulunma hakkın vardır.
+Cihazındaki verileri silmek için Android ayarlarından uygulama verilerini temizleyebilir ya da uygulamayı kaldırabilirsin.</p>
+<h2>7. Çocuklar</h2>
+<p>Uygulama her yaştan kullanıcıya yöneliktir ve çocukları tanımlamak için hiçbir veri toplamaz.
+Çocuklar “Rafiq’e sor”u yalnızca bir yetişkinle birlikte kullanmalıdır.</p>
+</section>
+
+<!-- ===================== FRANÇAIS ===================== -->
+<section id="fr" lang="fr" dir="ltr">
+<h1>Politique de confidentialité – رفيقك الإسلامي (Rafiq · NurIslam)</h1>
+<p>Mise à jour : décembre 2026 · Paquet de l’application : de.nurislam.app</p>
+<p class="note">Ceci est une traduction pour faciliter la compréhension. Seule la version allemande fait foi.</p>
+<h2>1. Responsable</h2>
+<p>Wael Hawash, Leipziger Straße 113, 34123 Kassel, Allemagne<br>
+E-mail : app.rafiqak@gmail.com</p>
+<h2>2. Principe</h2>
+<p>L’application est gratuite, sans publicité, sans compte utilisateur et sans aucun service d’analyse ou de suivi.
+Tes favoris, tes signets, tes propres invocations, ton suivi des prières, ton plan de khatma, ton compteur de tasbih, ta progression dans l’apprentissage des invocations,
+ton historique « Demande à Rafiq » (que tu peux désactiver et effacer), tes réglages
+et les fichiers d’adhan que tu ajoutes sont enregistrés <strong>uniquement sur ton appareil</strong>. Un fichier de sauvegarde n’est créé que si tu l’enregistres toi-même, à l’endroit que tu choisis.</p>
+<h2>3. Quelles données vont où – et pourquoi</h2>
+<table>
+<thead><tr><th>Fonction</th><th>Destinataire</th><th>Données transmises</th><th>Objectif</th></tr></thead>
+<tbody>
+<tr><td>Horaires de prière</td><td>Aladhan (api.aladhan.com)</td><td>Coordonnées ou lieu choisi, date, méthode de calcul, calcul du ʿAsr, adresse IP</td><td>Calculer les horaires de prière. Sans internet, l’application les calcule hors ligne sur ton appareil.</td></tr>
+<tr><td>Recherche de mosquées et de lieux</td><td>Services OpenStreetMap (Overpass, Nominatim)</td><td>Zone de la carte ou coordonnées, terme recherché (pour la recherche de lieu : uniquement le nom saisi, et seulement après avoir appuyé sur « Rechercher »), adresse IP</td><td>Trouver les mosquées proches, retrouver une adresse, définir le lieu de prière sans GPS</td></tr>
+<tr><td>Carte</td><td>Tuiles OpenStreetMap, Leaflet via unpkg.com</td><td>Zone de la carte, adresse IP</td><td>Afficher la carte (uniquement une fois ouverte)</td></tr>
+<tr><td>Récitation du Coran (en ligne)</td><td>Complexe du Roi Fahd (download.qurancomplex.gov.sa) ; en cas de panne, serveurs de secours (cdn.mp3quran.net, download.quranicaudio.com)</td><td>Adresse IP, sourate demandée</td><td>Diffuser l’audio. Les sourates intégrées à l’application fonctionnent hors ligne.</td></tr>
+<tr><td>« Demande à Rafiq » (IA)</td><td>Cloudflare (serveur du développeur ; si Gemini ne répond pas, Cloudflare Workers AI prend le relais) et Google (API Gemini)</td><td>Ta question et les derniers messages de la conversation, adresse IP</td><td>Générer la réponse. Les premières questions courtes et fréquentes, sans information personnelle, sont gardées en cache jusqu’à 30 jours, uniquement sous forme d’empreinte de la question avec la réponse toute prête. Les questions sur les invocations reçoivent une réponse directement tirée du contenu de l’application, sans rien envoyer. Merci de ne pas saisir de données personnelles.</td></tr>
+<tr><td>Liens vers les sources</td><td>sunnah.com, quran.com, tanzil.net, etc.</td><td>Uniquement si tu ouvres un lien, dans ton navigateur</td><td>Consulter la source</td></tr>
+</tbody></table>
+<p>« Demande à Rafiq » est limité à un certain nombre de questions par jour. Pour cela, le serveur ne garde qu’un compteur journalier anonyme :
+l’adresse IP et la date servent à calculer une empreinte irréversible (SHA-256). L’adresse IP elle-même n’est pas enregistrée, et les compteurs des jours précédents sont effacés.</p>
+<p>Ta position n’est utilisée que si tu l’autorises (horaires de prière, qibla, mosquées). La direction de la qibla est calculée entièrement sur ton appareil.</p>
+<h2>4. Autorisations</h2>
+<ul>
+<li><strong>Localisation :</strong> horaires de prière, qibla, mosquées à proximité.</li>
+<li><strong>Notifications, alarmes exactes, optimisation de la batterie :</strong> pour que l’adhan se déclenche à l’heure exacte.</li>
+<li><strong>Vibration :</strong> adhan silencieux, compteur de tasbih.</li>
+<li><strong>Internet :</strong> voir la section 3.</li>
+</ul>
+<h2>5. Base légale et durée de conservation</h2>
+<p>Les données ne sont transmises que pour faire fonctionner la fonction que tu utilises
+(art. 6, paragraphe 1, points b) et f) du RGPD). L’application ne conserve aucune donnée personnelle de façon permanente sur les serveurs du développeur. Pour Rafiq,
+les questions sont traitées uniquement pour y répondre, à l’exception du cache de réponses décrit plus haut
+(30 jours maximum, sans information personnelle) et du compteur journalier anonyme.
+Le traitement effectué par les services cités est régi par leurs propres politiques de confidentialité.</p>
+<h2>6. Tes droits</h2>
+<p>Tu as le droit d’accéder à tes données, de les faire rectifier ou effacer, d’en limiter le traitement, de t’y opposer et de déposer une plainte auprès d’une autorité de protection des données.
+Pour effacer les données enregistrées sur ton appareil, supprime les données de l’application dans les paramètres Android ou désinstalle l’application.</p>
+<h2>7. Enfants</h2>
+<p>L’application s’adresse à tous les âges et ne collecte aucune donnée permettant d’identifier des enfants.
+Les enfants ne devraient utiliser « Demande à Rafiq » qu’avec un adulte.</p>
+</section>
+
+<!-- ===================== ESPAÑOL ===================== -->
+<section id="es" lang="es" dir="ltr">
+<h1>Política de privacidad – رفيقك الإسلامي (Rafiq · NurIslam)</h1>
+<p>Última actualización: diciembre de 2026 · Paquete de la app: de.nurislam.app</p>
+<p class="note">Esta es una traducción para que se entienda mejor. La versión alemana es la que tiene validez legal.</p>
+<h2>1. Responsable</h2>
+<p>Wael Hawash, Leipziger Straße 113, 34123 Kassel, Alemania<br>
+Correo electrónico: app.rafiqak@gmail.com</p>
+<h2>2. Principio básico</h2>
+<p>La app es gratuita, sin anuncios, sin cuenta de usuario y sin servicios de análisis ni de seguimiento.
+Tus favoritos, marcadores, tus propias súplicas, el registro de oraciones, el plan de jatma, el contador de tasbih, tu progreso al aprender súplicas,
+el historial de «Pregunta a Rafiq» (puedes desactivarlo y borrarlo), tus ajustes
+y los archivos de adhan que añadas se guardan <strong>solo en tu dispositivo</strong>. Solo se crea un archivo de copia de seguridad si lo guardas tú, y en el lugar que tú elijas.</p>
+<h2>3. Qué datos se envían, a quién y por qué</h2>
+<table>
+<thead><tr><th>Función</th><th>Destinatario</th><th>Datos enviados</th><th>Finalidad</th></tr></thead>
+<tbody>
+<tr><td>Horarios de oración</td><td>Aladhan (api.aladhan.com)</td><td>Coordenadas o lugar elegido, fecha, método de cálculo, cálculo del ʿAsr, dirección IP</td><td>Calcular los horarios de oración. Sin internet, la app los calcula sin conexión en tu dispositivo.</td></tr>
+<tr><td>Búsqueda de mezquitas y lugares</td><td>Servicios de OpenStreetMap (Overpass, Nominatim)</td><td>Zona del mapa o coordenadas, término de búsqueda (en la búsqueda de lugares, solo el nombre que escribas y solo después de tocar «Buscar»), dirección IP</td><td>Encontrar mezquitas cercanas, averiguar una dirección y fijar el lugar de oración sin GPS</td></tr>
+<tr><td>Mapa</td><td>Teselas de OpenStreetMap, Leaflet a través de unpkg.com</td><td>Zona del mapa, dirección IP</td><td>Mostrar el mapa (solo cuando lo abras)</td></tr>
+<tr><td>Recitación del Corán (en línea)</td><td>Complejo del Rey Fahd (download.qurancomplex.gov.sa); si no está disponible, servidores de reserva (cdn.mp3quran.net, download.quranicaudio.com)</td><td>Dirección IP, sura solicitada</td><td>Reproducir el audio. Las suras incluidas en la app funcionan sin conexión.</td></tr>
+<tr><td>«Pregunta a Rafiq» (IA)</td><td>Cloudflare (servidor del desarrollador; si Gemini falla, se usa Cloudflare Workers AI como reserva) y Google (API de Gemini)</td><td>Tu pregunta y los últimos mensajes de la conversación, dirección IP</td><td>Generar la respuesta. Las primeras preguntas cortas y frecuentes que no contienen datos personales se guardan en caché hasta 30 días, solo como huella de la pregunta junto con la respuesta ya preparada. Las preguntas sobre súplicas se responden directamente con el contenido de la app, sin enviar nada. Por favor, no escribas datos personales.</td></tr>
+<tr><td>Enlaces a fuentes</td><td>sunnah.com, quran.com, tanzil.net y otros</td><td>Solo si abres un enlace, en el navegador</td><td>Consultar la fuente</td></tr>
+</tbody></table>
+<p>«Pregunta a Rafiq» tiene un límite diario de preguntas. Para ello, el servidor solo guarda un contador diario anónimo:
+con la dirección IP y la fecha se calcula una huella irreversible (SHA-256). La dirección IP en sí no se guarda, y los contadores de días anteriores se borran.</p>
+<p>Tu ubicación solo se usa si lo permites (horarios de oración, qibla, mezquitas). La dirección de la qibla se calcula por completo en tu dispositivo.</p>
+<h2>4. Permisos</h2>
+<ul>
+<li><strong>Ubicación:</strong> horarios de oración, qibla, mezquitas cercanas.</li>
+<li><strong>Notificaciones, alarmas exactas, optimización de batería:</strong> para que el adhan suene justo a su hora.</li>
+<li><strong>Vibración:</strong> adhan en silencio, contador de tasbih.</li>
+<li><strong>Internet:</strong> ver el apartado 3.</li>
+</ul>
+<h2>5. Base legal y plazo de conservación</h2>
+<p>Los datos solo se envían para ofrecer la función que estés usando en ese momento
+(art. 6.1 b) y f) del RGPD). La app no guarda de forma permanente ningún dato personal en los servidores del desarrollador. En Rafiq,
+las preguntas solo se procesan para responderlas, salvo la caché de respuestas descrita arriba
+(30 días como máximo, sin datos personales) y el contador diario anónimo.
+El tratamiento por parte de los servicios mencionados se rige por sus propias políticas de privacidad.</p>
+<h2>6. Tus derechos</h2>
+<p>Tienes derecho a acceder a tus datos, rectificarlos, suprimirlos, limitar su tratamiento u oponerte a él, y a presentar una reclamación ante una autoridad de protección de datos.
+Para borrar los datos guardados en tu dispositivo, borra los datos de la app en los ajustes de Android o desinstálala.</p>
+<h2>7. Menores</h2>
+<p>La app está pensada para todas las edades y no recoge datos para identificar a menores.
+Los niños solo deberían usar «Pregunta a Rafiq» junto con un adulto.</p>
+</section>
+
+<footer>
+<span lang="de">Diese Seite gehört zur kostenlosen, werbefreien App „رفيقك الإسلامي – Rafiq“ (de.nurislam.app).</span>
+</footer>
+</main>
+<script>
+(function(){
+  var langs=['de','ar','en','tr','fr','es'];
+  function pick(){
+    var h=(location.hash||'').slice(1).toLowerCase();
+    if(langs.indexOf(h)>=0) return h;
+    var n=((navigator.languages&&navigator.languages[0])||navigator.language||'de').slice(0,2).toLowerCase();
+    return langs.indexOf(n)>=0?n:'de';
+  }
+  function show(){
+    var l=pick();
+    langs.forEach(function(x){
+      document.getElementById(x).classList.toggle('on',x===l);
+      var a=document.querySelector('nav a[data-l="'+x+'"]'); if(a) a.classList.toggle('on',x===l);
+    });
+    document.documentElement.lang=l; document.documentElement.dir=(l==='ar'?'rtl':'ltr');
+    var t={de:'Datenschutzerklärung – Rafiq',ar:'سياسة الخصوصية – رفيقك',en:'Privacy Policy – Rafiq',tr:'Gizlilik Politikası – Rafiq',fr:'Politique de confidentialité – Rafiq',es:'Política de privacidad – Rafiq'};
+    document.title=t[l]; setTimeout(function(){window.scrollTo(0,0);},0);
+  }
+  window.addEventListener('hashchange',show); show();
+})();
+</script>
+</body></html>
